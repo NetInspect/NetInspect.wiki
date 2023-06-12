@@ -8,5 +8,5 @@ Because most of our MVVM is very similar, we have covered the basic principles o
 
 ## Table of Contents
 * [ViewModels](ViewModels)
-* [Pages](Pages)
+* [View](View)
 * [Other](Other)
