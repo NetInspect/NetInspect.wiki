@@ -1,4 +1,6 @@
 # View
+
+## Pages
 Our views are where we store our **_Pages_**. In our application, we have the following pages:
 - **_arpPage_**
 - _**DashboardPage**_
@@ -87,3 +89,6 @@ The `xaml` portion varies from page to page however blanket our xaml code in `<u
     </Grid>
 </ui:UiPage>
 ```
+
+## Windows
+The window follows the same concept as the pages however holds our main dashboard, and has some more specific `xaml` code. 
